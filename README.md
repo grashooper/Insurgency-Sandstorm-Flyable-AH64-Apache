@@ -6,6 +6,16 @@ This mod adds a flyable two-seat **AH-64 Apache** attack helicopter to *Insurgen
 
 To take off, power up the engine by holding **W**, and then thrust upward by holding **Left Shift**. Press **Left Alt** to toggle Auto Hover.
 
+## Screenshots
+
+| Pilot Cockpit HUD & Hydra 70 | Gunner TADS White-Hot FLIR (2.0x) |
+|---|---|
+| ![Pilot Cockpit HUD](docs/screenshots/01_pilot_cockpit_hud.jpg) | ![Gunner TADS White-Hot FLIR 2.0x](docs/screenshots/02_gunner_flir_white_hot_1.jpg) |
+
+| Gunner TADS White-Hot FLIR (Courtyard) | Gunner TADS Day Mode (2.0x) | Gunner TADS Day Mode (4.0x) |
+|---|---|---|
+| ![Gunner TADS White-Hot FLIR Courtyard](docs/screenshots/03_gunner_flir_white_hot_2.jpg) | ![Gunner TADS Day Mode 2.0x](docs/screenshots/04_gunner_tads_day_2x.jpg) | ![Gunner TADS Day Mode 4.0x](docs/screenshots/05_gunner_tads_day_4x.jpg) |
+
 ## Features
 - **Pilot Seat**: Full helicopter flight controls + **Hydra 70 Rockets** (38 rockets total, 19 twin-rocket salvos, 25s auto-reload) + flight HUD (airspeed in km/h, AGL altitude in meters, pitch/roll attitude ladder, and a rocket ammo/reload counter).
 - **Gunner Seat (TADS)**: **M230 30mm Chain Gun** (625 RPM, full turret traverse with parallax convergence) + **1.0x / 2.0x / 4.0x** optical zoom + **White-Hot FLIR Thermal Imaging** (enemy & vehicle heat signatures, movement-based heat tiers, 25s corpse cooling, dim friendly IFF silhouettes, depth-based occlusion, and clean CustomDepth restoration for theater mod compatibility).
