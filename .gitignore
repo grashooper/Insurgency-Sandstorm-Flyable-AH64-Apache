@@ -1,0 +1,18 @@
+# Unreal / Sandstorm ModKit generated & build outputs
+Metadata/
+AssetRegistry.bin
+dist/
+Saved/
+Intermediate/
+DerivedDataCache/
+Binaries/
+Build/
+
+# Archives & logs
+*.zip
+*.pak
+*.log
+
+# IDE
+.vs/
+.vscode/
